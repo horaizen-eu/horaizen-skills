@@ -17,13 +17,14 @@ Walk through each item under **Checks** in the browser, as the user would. Judge
 
 ## 3. Record the demo
 
-Copy [demo.spec.ts](demo.spec.ts) into the repo's Playwright folder as `demo-<slug>.spec.ts` and fill in the plan's demo steps. It stays in the repo as the test for this feature.
+Choose up to three existing screens the user would notice have changed. Then start a subagent on a cheap model, `haiku` in Claude Code or `gpt-6-luna` in Codex, because this step is mostly clicking and waiting:
 
-```bash
-DEMO=1 npx playwright test demo-<slug>
+```
+Follow <this skill's folder>/DEMO.md for plans/<slug>.md.
+Before and after: <each screen, how to reach it, and what changed on it>.
 ```
 
-Open the screenshots it saves and confirm they show the real flow. The video is `test-results/**/video.webm`. If it is missing, run `npx playwright install ffmpeg` and record again.
+It returns a video of the new flow and one before and after image per screen. Open the images and the demo's screenshots yourself, and send it back if they miss the change or show an error, a loading state or the wrong page.
 
 ## 4. Review, if the risk is high
 
@@ -34,19 +35,27 @@ Ask a fresh GPT-6.2 Sol session to compare the diff with the plan. Fix what is r
 Push the branch, then:
 
 ```bash
-gh pr create --title "<type>: <what the user can now do>" --body-file /tmp/pr.md --attach <video.webm>
+gh pr create --title "<type>: <what the user can now do>" --body-file /tmp/pr.md \
+  --attach <video.webm> --attach <before-after-1.png>
 ```
 
-`--attach` needs GitHub CLI 2.99 or newer, and the video must stay under 10 MB.
+`--attach` needs GitHub CLI 2.99 or newer, and each file must stay under 10 MB. Use the same path in the body and in `--attach`, and GitHub shows the file in that spot.
 
 ```markdown
 <What you can now do, in one or two sentences.>
 
+## New flow
+![](<video.webm>)
+
+## Before and after
+**<What changed on this screen.>**
+![Before on the left, after on the right](<before-after-1.png>)
+
 ## Checks
 | Check | Result |
 
-## Not in the video
-<Faked parts, and anything you could not test.>
+## Not shown
+<Faked parts, anything you could not test, and why if there is no before and after.>
 
 ## Decided while building
 
