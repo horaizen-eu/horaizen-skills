@@ -21,7 +21,7 @@ media="gsap-core gsap-performance gsap-plugins gsap-react gsap-scrolltrigger
   hyperframes-cli hyperframes-core hyperframes-creative hyperframes-keyframes
   hyperframes-registry hyperframes-studio media-use higgsfield-generate
   higgsfield-marketplace-cards higgsfield-product-photoshoot higgsfield-soul-id
-  animate animation-vocabulary emil-design-eng find-animation-opportunities
+  animate emil-design-eng find-animation-opportunities
   improve-animations review-animations"
 
 apply=false
