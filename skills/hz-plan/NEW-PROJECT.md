@@ -11,6 +11,10 @@ The first PR is a demo the user can click. It is not a foundation.
 
 Slice 1 begins by deleting every template module the demo does not use, such as billing, AI chat, admin, leads, blog and docs. Take its packages, tests, env variables and instructions too. Commit once the build passes. Code that stays gets read, tested and maintained by every later session.
 
+## Get the look for free
+
+Take buttons, forms, dialogs, charts and page sections from [SMOOTHUI.md](../hz-mock/SMOOTHUI.md), and set the project's own accent colour in slice 1. The demo then looks finished without a design phase.
+
 ## Fake what is slow
 
 Fake third-party approvals, webhooks, background jobs and email. Show their result on screen and list each one under **Faked for now**.
