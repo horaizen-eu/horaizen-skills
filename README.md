@@ -11,7 +11,7 @@ idea → hz-plan → hz-mock → you approve → hz-build → hz-ship → you wa
 | [hz-plan](skills/hz-plan/SKILL.md) | One page built around a goal and a demo, checked once by the other model. Turns "make it nicer" into named changes | Opus 5.6 (xhigh) or Astra 6.3 (high) |
 | [hz-mock](skills/hz-mock/SKILL.md) | A clickable mock from real components, only when there is a new screen | Same session as the plan |
 | [hz-build](skills/hz-build/SKILL.md) | The plan, built slice by slice | GPT-6.2 Sol |
-| [hz-ship](skills/hz-ship/SKILL.md) | Checks, a video of the demo and the PR | Sonnet 5.6 or Terra 6.1 |
+| [hz-ship](skills/hz-ship/SKILL.md) | Checks and a PR with a video of the new flow and before and after images | Sonnet 5.6 or Terra 6.1, with Haiku 5.5 or Luna 6 recording |
 
 Small fixes skip the plan. Ask for the fix and open the PR.
 
@@ -24,7 +24,7 @@ cd horaizen-skills && scripts/link.sh
 
 Restart Claude Code and Codex. Start with `/hz-plan <idea>` in Claude Code or `$hz-plan <idea>` in Codex.
 
-You need both CLIs signed in for the second opinion, and GitHub CLI 2.99 or newer to attach videos. Orca is optional.
+You need both CLIs signed in for the second opinion, and GitHub CLI 2.99 or newer to attach videos and images. Orca is optional.
 
 ## The ideas behind it
 
