@@ -1,0 +1,16 @@
+---
+name: hz-mock
+description: Build a quick clickable mock of the screens in a plan. Use when hz-plan calls for it, or when the user asks for an hz mock.
+---
+
+# Mock
+
+Settle what is on each screen and where it goes. Polish comes later.
+
+1. Build every screen in the plan's demo under one throwaway route, `/mock/<slug>`, linked so the user can click through the flow.
+2. Use the repo's existing components with believable fake data. Keep it to layout: no database, API, new styles or animation.
+3. Where the layout is a real question, show two versions of that one screen. Everywhere else, pick one.
+4. Open it at phone and desktop width and fix what is broken.
+5. Give the user the link, screenshots and at most three questions.
+
+When they choose, write the choice under **Decisions** in the plan. Slice 1 turns the mock into the real screens and deletes the route.
