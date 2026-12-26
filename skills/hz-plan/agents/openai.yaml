@@ -1,0 +1,5 @@
+interface:
+  display_name: "Horaizen plan"
+  short_description: "One-page plan built around a demo"
+policy:
+  allow_implicit_invocation: false
