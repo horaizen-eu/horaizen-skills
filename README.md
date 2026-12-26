@@ -8,7 +8,7 @@ idea → hz-plan → hz-mock → you approve → hz-build → hz-ship → you wa
 
 | Skill | What you get | Model |
 | --- | --- | --- |
-| [hz-plan](skills/hz-plan/SKILL.md) | One page built around a demo, checked once by the other model | Opus 5.6 (xhigh) or Astra 6.3 (high) |
+| [hz-plan](skills/hz-plan/SKILL.md) | One page built around a goal and a demo, checked once by the other model. Turns "make it nicer" into named changes | Opus 5.6 (xhigh) or Astra 6.3 (high) |
 | [hz-mock](skills/hz-mock/SKILL.md) | A clickable mock from real components, only when there is a new screen | Same session as the plan |
 | [hz-build](skills/hz-build/SKILL.md) | The plan, built slice by slice | GPT-6.2 Sol |
 | [hz-ship](skills/hz-ship/SKILL.md) | Checks, a video of the demo and the PR | Sonnet 5.6 or Terra 6.1 |
