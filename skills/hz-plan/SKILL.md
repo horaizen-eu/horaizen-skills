@@ -20,9 +20,9 @@ Done when you can name the files to change and the feature to copy.
 
 ## 2. Ask once
 
-Open with the goal as you understand it, in one sentence: who can do what afterwards, and why it matters. Then send every question whose answer would change the plan in the same message, numbered, each with the answer you recommend. Look facts up yourself; only decisions go to the user. Where they skip a question, take your recommendation. If they correct the goal, redo the questions once.
+If the ask leans on a feeling ("beautiful", "realistic", "smooth", "clean"), read [WORDS.md](WORDS.md) before you write to the user. Its named moves go in the message below as one of the numbered questions.
 
-If the ask leans on a feeling ("beautiful", "realistic", "smooth", "clean"), follow [WORDS.md](WORDS.md) to turn it into named changes.
+Open with the goal as you understand it, in one sentence: who can do what afterwards, and why it matters. Then send every question whose answer would change the plan in the same message, numbered, each with the answer you recommend. Look facts up yourself; only decisions go to the user. Where they skip a question, take your recommendation. If they correct the goal, redo the questions once.
 
 ## 3. Write
 
