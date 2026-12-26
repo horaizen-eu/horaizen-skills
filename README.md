@@ -30,6 +30,7 @@ You need both CLIs signed in for the second opinion, and GitHub CLI 2.99 or newe
 
 - **Demo first.** The first PR is something you can click. Foundations come when the demo needs them.
 - **Slices you can see.** Every step ends with something on screen, so a wrong turn shows up early.
+- **Borrow the interface.** Missing pieces come from [SmoothUI](https://smoothui.dev), matched to the job by [one guide](skills/hz-mock/SMOOTHUI.md) that planning, mocking and building all read.
 - **Think once.** One round of questions, one review of the plan, one full run of the checks.
 - **Rules live in the repo.** These skills say how we work. Each project's `AGENTS.md` says how its code works.
 

@@ -43,7 +43,7 @@ Save to `plans/<slug>.md`. If there is a Linear ticket, link the plan there.
 ## Later
 ```
 
-- **Slices:** five at most, each ending in something visible. Slice 1 makes the whole demo clickable with faked parts. Later slices replace the fakes.
+- **Slices:** five at most, each ending in something visible. Slice 1 makes the whole demo clickable with faked parts. Later slices replace the fakes. When a slice needs an interface piece the repo lacks, pick it from [SMOOTHUI.md](../hz-mock/SMOOTHUI.md) and name it in the slice, such as `@smoothui/animated-stepper`.
 - **Checks:** three to seven things someone can see or run.
 - **Later:** everything you cut. If the plan runs past a page, the demo is too big, so cut more.
 - **High risk:** money, sign-in, one customer seeing another's data, migrations on live data, or availability.

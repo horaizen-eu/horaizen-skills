@@ -8,7 +8,7 @@ description: Build an approved plan from plans/, slice by slice. Use only when g
 The thinking is done and approved. Follow the plan and finish quickly.
 
 1. Read the plan, `AGENTS.md` and the feature the plan says to copy. Open other files as you need them.
-2. Build one slice at a time, matching the feature you are copying. Look at the result on screen, then commit.
+2. Build one slice at a time, matching the feature you are copying. Install any `@smoothui/` component the plan names as [SMOOTHUI.md](../hz-mock/SMOOTHUI.md) says, and look there before writing an interface piece from scratch. Look at the result on screen, then commit.
 3. Write a test for each rule about money, permissions, dates or stock. Run only that test file. The full checks run once, in hz-ship.
 4. Build what the plan says. A better idea goes under **Later**.
 
